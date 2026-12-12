@@ -98,6 +98,7 @@ section { padding: 72px 0; }
 .section-head p { color: var(--muted); margin: 14px 0 0; font-size: 19px; }
 
 .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.feature.wide { grid-column: 1 / -1; }
 .feature {
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 28px;
