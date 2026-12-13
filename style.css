@@ -45,15 +45,28 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lilac); outline
 
 /* Topplinje */
 .top {
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 22px 0;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px 16px; padding: 22px 0;
 }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .brand img { width: 40px; height: 40px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
 .brand b { font-family: var(--serif); font-weight: 400; font-size: 26px; letter-spacing: -0.01em; }
-.top nav { display: flex; gap: 22px; font-size: 16px; }
+.top nav { display: flex; align-items: center; gap: 22px; font-size: 16px; }
 .top nav a { text-decoration: none; color: var(--muted); }
 .top nav a:hover { color: var(--ink); }
+
+/* Språkknapp (norsk / engelsk) */
+.top nav a.lang {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 7px 15px 7px 12px; border-radius: 999px;
+  background: rgba(255,255,255,0.85); border: 1px solid rgba(36,34,43,0.16);
+  color: var(--ink); font-weight: 600; font-size: 15px; line-height: 1.2;
+  box-shadow: 0 1px 4px rgba(36,34,43,0.06);
+}
+.top nav a.lang:hover { background: #fff; border-color: rgba(36,34,43,0.3); }
+.top nav a.lang:focus-visible { border-radius: 999px; }
+.lang svg { width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; }
+.lang-short { display: none; }
 
 /* Forside */
 .hero {
@@ -172,8 +185,14 @@ footer nav { display: flex; gap: 20px; }
 }
 @media (max-width: 600px) {
   body { font-size: 17px; }
-  .top nav { gap: 14px; font-size: 15px; }
+  .top nav { gap: 10px; font-size: 15px; }
+  .brand { gap: 10px; }
+  .brand img { width: 36px; height: 36px; border-radius: 9px; }
+  .brand b { font-size: 24px; }
   .top nav .hide-sm { display: none; }
+  .top nav a.lang { padding: 6px 11px 6px 9px; gap: 5px; font-size: 14px; }
+  .lang-long { display: none; }
+  .lang-short { display: inline; }
   .features { grid-template-columns: 1fr; }
   section { padding: 52px 0; }
   .gallery figure { flex-basis: 200px; }
