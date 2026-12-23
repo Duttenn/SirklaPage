@@ -15,7 +15,11 @@ Statiske HTML-filer uten byggesteg, laget for GitHub Pages.
 
 Hver side har en lenke til samme side på det andre språket («English» / «Norsk»), øverst og nederst.
 
-## Før lansering
+## App Store
 
-1. Fjern `<meta name="robots" content="noindex, nofollow">` fra alle sidene, og tøm `robots.txt`, så siden kan dukke opp i søk.
-2. Bytt «Kommer snart på App Store» / «Coming soon to the App Store» på begge forsidene med lenke til appen.
+Sirkla er lansert, og sidene kan dukke opp i søk. Begge forsidene lenker til appen:
+
+- Norsk: https://apps.apple.com/no/app/sirkla-period-tracker/id6846169553?l=nb
+- Engelsk: https://apps.apple.com/app/sirkla-period-tracker/id6846169553 (Apple viser butikken i brukerens eget land)
+
+Omtal bare funksjoner som er ute i App Store. Endres det hvordan data behandles, oppdater `personvern.html` og `privacy.html` og datoen øverst på begge før versjonen lanseres.
